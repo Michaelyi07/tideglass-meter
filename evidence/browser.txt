@@ -1,0 +1,7 @@
+Node v22.23.1 Chromium 161.0.8219.4
+25 / 75 arc 24.9899 74.9697 baseline 25.0000 75.0000
+pause drift 0; wrong expectation rejected
+PASS clamp 120/-10, replay, decimal, drag, reduced motion, mobile, reset
+PASS top seam 100 to 98, 0 to 2
+PASS circular scrub 25-75, keyboard 74, offline freeze, reconnect both states, 2x/0.5x telemetry
+PASS browser checks; errors 0
